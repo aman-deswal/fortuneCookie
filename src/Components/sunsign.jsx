@@ -1,5 +1,6 @@
 import React, {Component} from "react";
 import './sunsign.css'
+import PromoBanner from './PromoBanner';
 import aries from './aries_logo.png'
 import taurus from './Taurus_logo.png';
 import gemini from './gemini_logo.png';
@@ -36,6 +37,7 @@ class Sunsign extends Component {
             render() {
             return (
                 <>
+                    <PromoBanner />
                     <div className="appHeader"><img src={logo} width={175} height={95} alt="fortune cookie logo"/>
                     <h1>Fortune Cookie</h1></div>
                     <h2>Choose Your Sign</h2>
