@@ -1,38 +1,47 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.welcome-page {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 24px;
+  background: linear-gradient(180deg, #ffd84d 0 160px, #000 160px 100%);
 }
 
-.App-link {
-  color: burlywood;
+.welcome-card {
+  width: min(100%, 980px);
+  text-align: center;
+  color: #ffd84d;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.welcome-logo {
+  width: min(100%, 760px);
+  height: auto;
+  display: block;
+  margin: 0 auto 24px;
+}
+
+.welcome-title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.welcome-copy {
+  margin: 16px 0 28px;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+.welcome-button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+  background: #ffd84d;
+  cursor: pointer;
+}
+
+.welcome-button:hover {
+  background: #ffea86;
 }

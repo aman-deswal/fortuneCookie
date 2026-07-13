@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the welcome page', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText(/welcome to fortune cookie/i)).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /enter/i })).toBeInTheDocument();
 });
